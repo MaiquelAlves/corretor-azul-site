@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "contact": "Contacto"
+  },
+
+  "hero": {
+    "title": "Conectamos personas con las propiedades ideales",
+    "subtitle": "Ventas, alquileres y servicio especializado en Brasil, Argentina y Paraguay.",
+    "cta": "Habla con un corredor"
+  },
+
+  "services": {
+    "card1Title": "Ventas y alquileres de inmuebles",
+    "card1Summary": "Encuentra el lugar perfecto con seguridad y rapidez.",
+    "card1Details": "Trabajamos con inmuebles residenciales y comerciales, tasaciones técnicas y soporte jurídico completo.",
+
+    "card2Title": "Administración de alquileres",
+    "card2Summary": "Gestión completa y transparente.",
+    "card2Details": "Contratos, inspecciones, reajustes, mantenimiento y atención a inquilinos 24 h.",
+
+    "card3Title": "Atención LATAM",
+    "card3Summary": "Operaciones en Brasil, Argentina y Paraguay.",
+    "card3Details": "Equipo bilingüe, asesoría cambiaria y preparación de documentación para clientes extranjeros."
+  },
+
+  "cta": {
+    "title": "¡Habla con un corredor ahora mismo!",
+    "desc": "Estamos listos para responder tus preguntas y ayudarte con tu inmueble.",
+    "whatsapp": "WhatsApp",
+    "email": "Correo"
+  },
+
+  "footer": {
+    "rights": "© 2025 Corretor Azul — Todos los derechos reservados.",
+    "made": "Hecho con ♥ en Porto Alegre"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "corretor-azul-site",
+  "version": "1.0.0",
+  "private": true,
+
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+
+    "i18n:extract": "i18next-scanner --config scripts/i18n-scanner.config.js",
+    "i18n:extract:ci": "npm run i18n:extract -- --fail-on-warnings",
+
+    "lint": "eslint --ext .js,.jsx src",
+    "lint:fix": "eslint --fix --ext .js,.jsx src",
+
+    "prepare": "husky install",
+    "test": "echo \"(adicione seus testes aqui)\""
+  },
+
+  "lint-staged": {
+    "src/**/*.{js,jsx}": [
+      "eslint --fix",
+      "npm run i18n:extract",
+      "git add"
+    ]
+  },
+
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "i18next": "^25.3.2",
+    "i18next-browser-languagedetector": "^8.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-i18next": "^15.6.0",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^6.22.3",
+    "react-helmet-async": "^2.0.5"
+  },
+
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.21",
+
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.34.1",
+    "eslint-plugin-i18next": "^6.1.3",
+    "eslint-config-prettier": "^9.1.0",
+
+    "husky": "^9.1.7",
+    "lint-staged": "^16.1.2",
+
+    "i18next-http-backend": "^2.4.3",
+    "i18next-icu": "^2.0.4",
+    "i18next-scanner": "^4.6.0",
+
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+
+    "vite": "^4.5.14",
+    "vite-plugin-pwa": "^0.19.3"
+  }
+}

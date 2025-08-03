@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Início",
+    "services": "Serviços",
+    "contact": "Contato"
+  },
+
+  "hero": {
+    "title": "Conectamos pessoas aos imóveis ideais",
+    "subtitle": "Venda, administração e atendimento especializado em Brasil, Argentina e Paraguai.",
+    "cta": "Fale com um corretor"
+  },
+
+  "services": {
+    "card1Title": "Vendas e locações de imóveis",
+    "card1Summary": "Encontre o lugar perfeito com segurança e rapidez.",
+    "card1Details": "Trabalhamos com imóveis residenciais e comerciais, avaliações técnicas e suporte jurídico completo.",
+
+    "card2Title": "Administração de locação",
+    "card2Summary": "Gestão completa e transparente.",
+    "card2Details": "Contratos, vistorias, reajustes, manutenção e atendimento ao inquilino 24 h.",
+
+    "card3Title": "Atendimento LATAM",
+    "card3Summary": "Operações no Brasil, Argentina e Paraguai.",
+    "card3Details": "Equipe bilíngue, assessoria cambial e preparação de documentação para clientes estrangeiros."
+  },
+
+  "cta": {
+  "title": "Fale com um corretor agora!",
+  "desc": "Estamos prontos para responder às suas perguntas e ajudar com seu imóvel.",
+  "whatsapp": "WhatsApp",
+  "email": "Email"
+}
+
+}

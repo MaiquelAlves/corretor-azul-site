@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "contact": "Contact"
+  },
+
+  "hero": {
+    "title": "We connect people with the ideal properties",
+    "subtitle": "Sales, rentals and specialized service in Brazil, Argentina and Paraguay.",
+    "cta": "Talk to an agent"
+  },
+
+  "services": {
+    "card1Title": "Property sales & rentals",
+    "card1Summary": "Find the perfect place with safety and speed.",
+    "card1Details": "We handle residential and commercial properties, technical appraisals and full legal support.",
+
+    "card2Title": "Lease management",
+    "card2Summary": "Complete and transparent management.",
+    "card2Details": "Contracts, inspections, rent adjustments, maintenance and 24 h tenant support.",
+
+    "card3Title": "LATAM service",
+    "card3Summary": "Deals in Brazil, Argentina and Paraguay.",
+    "card3Details": "Bilingual team, currency advisory and paperwork prep for foreign clients."
+  },
+
+  "cta": {
+    "title": "Talk to an agent right now!",
+    "desc": "We’re ready to answer your questions and help with your property.",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+
+  "footer": {
+    "rights": "© 2025 Corretor Azul — All rights reserved.",
+    "made": "Made with ♥ in Porto Alegre"
+  }
+}
